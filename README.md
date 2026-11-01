@@ -20,10 +20,10 @@ Passionate about reliable systems, clean code, and security. Continuously learni
 
 # **Experience** 💼
 
-- **BEANS X CO., LTD.** — Senior Fullstack Developer
+- **BEANS X CO., LTD.** — Fullstack Developer
   - Led project development and management for small, medium, and large-scale projects
 
-- **Tokumi Electronics Thai Co., Ltd.** – Nakhon Ratchasima, Thailand (January 2017 - April 2023) — Senior Programmer
+- **Tokumi Electronics Thai Co., Ltd.** – Nakhon Ratchasima, Thailand (January 2017 - April 2023) — Programmer
   - Developed and maintained software and web applications for production systems and ERP; reduced costs related to vendor programmers.
 
 - **Thai Imagination Technology** (January 2016 - April 2016) — Programmer
