@@ -16,7 +16,8 @@ Passionate about reliable systems, clean code, and security. Continuously learni
 - Nest.js/Node.js
 - Angular
 - C#/.NET
-
+- Go
+- Java
 
 # **Experience** 💼
 
