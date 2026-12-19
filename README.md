@@ -4,7 +4,7 @@
 
 9+ years of experience developing web applications, backend APIs and production systems. I work primarily with TypeScript, Next.js and NestJS, covering system design, development, deployment and maintenance.
 
-My open-source work focuses on engineering tools, public APIs, security, and software for Thai developers.
+My open-source work focuses on engineering tools, public APIs, application security, AI integration and software for Thai developers.
 
 [Work GitHub account](https://github.com/nuttakulBeanX)
 
@@ -24,6 +24,13 @@ My open-source work focuses on engineering tools, public APIs, security, and sof
 - **[NestJS File Processing](https://github.com/nuttakulsv/nestjs-file-processing)** — Streaming uploads, content validation, image processing, object storage and background jobs.
 - **[Tradeoff Lab](https://github.com/nuttakulsv/tradeoff-lab)** — Comparative load and failure testing of modular monolith and event-driven microservice architectures.
 - **[Nest Arch Guard](https://github.com/nuttakulsv/nest-arch-guard)** — Automated checks for module dependencies, architecture boundaries and circular dependencies.
+- **[Code Hotspots](https://github.com/nuttakulsv/code-hotspots)** · **[Decision Log](https://github.com/nuttakulsv/decision-log)** — Git history analysis for refactoring priorities and architecture decision records integrated with pull requests.
+
+### Application development & AI integration
+
+- **[Book Library Management](https://github.com/nuttakulsv/library-book-management)** — Full-stack Next.js and NestJS application with role-based access, catalog management, borrowing workflows, PostgreSQL/SQLite and Docker Compose.
+- **[NestJS OpenClaw Service](https://github.com/nuttakulsv/let-go-open-claw)** — HTTP API for agent tasks, email summarization, skill execution, messaging channels and scheduled health checks.
+- **[Retro Dialogue World](https://github.com/nuttakulsv/retro-dialogue-world)** — Interactive RPG prototype with streaming AI dialogue, OpenAI and Anthropic integrations, speech recognition and synthesis.
 
 ### Security & reliability
 
@@ -31,6 +38,7 @@ My open-source work focuses on engineering tools, public APIs, security, and sof
 - **[Incident Kit](https://github.com/nuttakulsv/incident-kit)** — Incident management, on-call rotation, alerts and status pages using GitHub Actions. [Demo](https://nuttakulsv.github.io/incident-kit/).
 - **[Thai PII Scan](https://github.com/nuttakulsv/thai-pii-scan)** — Personal data detection in source code, fixtures, logs and commits.
 - **[No Prod Data](https://github.com/nuttakulsv/no-prod-data)** · **[Leaky Bundle](https://github.com/nuttakulsv/leaky-bundle)** — Production data access controls for coding agents and client-side secret detection.
+- **[Injection Range](https://github.com/nuttakulsv/injection-range)** · **[Phantom Deps](https://github.com/nuttakulsv/phantom-deps)** — Prompt injection evaluation for coding agents and package registry checks against nonexistent dependencies.
 
 ### Thai developer tools & open data
 
@@ -38,12 +46,15 @@ My open-source work focuses on engineering tools, public APIs, security, and sof
 - **[PromptPay Slip Parser](https://github.com/nuttakulsv/promptpay-slip-parser)** — Transfer-slip QR decoding, CRC checks, bank identification and duplicate reference detection. [Demo](https://nuttakulsv.github.io/promptpay-slip-parser/).
 - **[Thai e-GP](https://github.com/nuttakulsv/thai-egp)** · **[Thai Local Spend](https://github.com/nuttakulsv/thai-local-spend)** — Public procurement data processing and expenditure visualization. [Demo](https://nuttakulsv.github.io/thai-local-spend/).
 - **[Thai Speakable](https://github.com/nuttakulsv/thai-speakable)** · **[Thai Search Kit](https://github.com/nuttakulsv/thai-search-kit)** · **[Thai PDF Kit](https://github.com/nuttakulsv/thai-pdf-kit)** — Thai language support for speech, search and document rendering.
+- **[ThaiProof](https://github.com/nuttakulsv/thaiproof)** — Thai language proofreading and text-quality checks for web applications, CLI workflows and CI. [Demo](https://nuttakulsv.github.io/thaiproof/).
 
 <details>
 <summary>Additional projects</summary>
 
-- **Engineering tools** — [Code Hotspots](https://github.com/nuttakulsv/code-hotspots), [Decision Log](https://github.com/nuttakulsv/decision-log), [Engineering Ladder TH](https://github.com/nuttakulsv/engineering-ladder-th)
-- **AI development tooling** — [Honest Tests](https://github.com/nuttakulsv/honest-tests), [Safe Migrations](https://github.com/nuttakulsv/safe-migrations), [Stay in Lane](https://github.com/nuttakulsv/stay-in-lane)
+- **Engineering leadership** — [Engineering Ladder TH](https://github.com/nuttakulsv/engineering-ladder-th), a Thai engineering career framework with a [self-assessment tool](https://nuttakulsv.github.io/engineering-ladder-th/)
+- **AI development tooling** — [Honest Tests](https://github.com/nuttakulsv/honest-tests), [Safe Migrations](https://github.com/nuttakulsv/safe-migrations), [Stay in Lane](https://github.com/nuttakulsv/stay-in-lane), [Was It Me](https://github.com/nuttakulsv/was-it-me), [Receipts](https://github.com/nuttakulsv/receipts), [Think Like](https://github.com/nuttakulsv/think-like)
+- **Computer vision and document validation** — [OMR Sheet Detection](https://github.com/nuttakulsv/omr-sheet-detect), an OpenCV answer-sheet recognition prototype; [Thai ID Card Kit](https://github.com/nuttakulsv/thai-id-card-kit) and [Payment Card Kit](https://github.com/nuttakulsv/payment-card-kit), reference utilities with synthetic OCR test specimens.
+- **Application prototypes** — [Traffic Command Hub](https://github.com/nuttakulsv/traffic-command-hub), a simulated traffic dashboard with a [live demo](https://traffic-command-hub.vercel.app/); [Admin Realm Builder](https://github.com/nuttakulsv/admin-realm-builder), a multi-site administration UI prototype.
 - **Public data and API tools** — [Awesome Thai API](https://github.com/nuttakulsv/awesome-thai-api), [Data.go.th tools](https://github.com/nuttakulsv/data-go-th)
 - **Public APIs** — [UnitPrice](https://github.com/nuttakulsv/unitprice), [DateClear](https://github.com/nuttakulsv/dateclear), [FairBill](https://github.com/nuttakulsv/fairbill), [ShelfDays](https://github.com/nuttakulsv/shelfdays)
 - **Engineering practice** — [Staff Katas](https://github.com/nuttakulsv/staff-katas), [System Design Katas](https://github.com/nuttakulsv/system-design-katas), [Incident Katas](https://github.com/nuttakulsv/incident-katas)
@@ -60,7 +71,7 @@ My open-source work focuses on engineering tools, public APIs, security, and sof
 | Data | PostgreSQL, SQLite, data modeling and import pipelines |
 | Infrastructure | Docker, Kubernetes, GitHub Actions, Cloudflare Workers, CI/CD |
 | Engineering practices | System design, modular architecture, event-driven systems, performance testing, vulnerability assessment, incident management |
-| Interactive applications | Godot, WebGL |
+| Interactive applications & computer vision | Godot, WebGL, Web Speech API, OpenCV |
 
 ## Professional experience
 
