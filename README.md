@@ -10,6 +10,18 @@ My open-source work focuses on engineering tools, public APIs, application secur
 
 ## Featured projects
 
+### [PromptPay Slip Parser](https://github.com/nuttakulsv/promptpay-slip-parser)
+
+[![A slip image goes in, one status comes out](https://raw.githubusercontent.com/nuttakulsv/promptpay-slip-parser/main/docs/hero-en.svg)](https://github.com/nuttakulsv/promptpay-slip-parser)
+
+A customer sends a picture of a Thai transfer slip. Did they really pay? One call reads the QR, blocks reused slips and confirms the money with a slip checking service. Library, command line and HTTP service. [Try it in the browser](https://nuttakulsv.github.io/promptpay-slip-parser/).
+
+### [Tradeoff Lab](https://github.com/nuttakulsv/tradeoff-lab)
+
+One order system built three ways, load-tested and broken on purpose, so the monolith or microservices question can be argued with numbers. When payment answers were lost for 10 seconds, the plain monolith charged up to 336 customers who got no order. A table and 75 lines brought that to zero, without a broker. [The write-up](https://github.com/nuttakulsv/tradeoff-lab/blob/main/docs/articles/no-answer-is-not-no-charge.th.md) (Thai) · [Design decisions](https://github.com/nuttakulsv/tradeoff-lab/tree/main/docs/decisions)
+
+### Live applications
+
 | [CosmoDex](https://github.com/nuttakulsv/cosmodex) | [Infra Toybox](https://github.com/nuttakulsv/infra-toybox) |
 | --- | --- |
 | [![CosmoDex 3D astronomy explorer](https://raw.githubusercontent.com/nuttakulsv/cosmodex/main/docs/images/explore.jpg)](https://cosmodex.nuttakul-sv.workers.dev/explore/) | [![Infra Toybox architecture simulator](https://raw.githubusercontent.com/nuttakulsv/infra-toybox/main/docs/screenshot.png)](https://infra-toybox.nuttakul-sv.workers.dev/) |
@@ -22,7 +34,6 @@ My open-source work focuses on engineering tools, public APIs, application secur
 
 - **[NestJS Starter Production](https://github.com/nuttakulsv/nestjs-starter-production)** — PostgreSQL, Drizzle, schema validation, authentication and structured API errors.
 - **[NestJS File Processing](https://github.com/nuttakulsv/nestjs-file-processing)** — Streaming uploads, content validation, image processing, object storage and background jobs.
-- **[Tradeoff Lab](https://github.com/nuttakulsv/tradeoff-lab)** — Comparative load and failure testing of modular monolith and event-driven microservice architectures.
 - **[Nest Arch Guard](https://github.com/nuttakulsv/nest-arch-guard)** — Automated checks for module dependencies, architecture boundaries and circular dependencies.
 - **[Code Hotspots](https://github.com/nuttakulsv/code-hotspots)** · **[Decision Log](https://github.com/nuttakulsv/decision-log)** — Git history analysis for refactoring priorities and architecture decision records integrated with pull requests.
 
@@ -35,6 +46,7 @@ My open-source work focuses on engineering tools, public APIs, application secur
 ### Security & reliability
 
 - **[VAScope](https://github.com/nuttakulsv/vascope)** — Vulnerability assessment with scanner cross-checks, CVSS, EPSS and CISA KEV prioritization, and Excel reporting.
+- **[Uptime Monitor](https://github.com/nuttakulsv/uptime-monitor)** — Website monitoring for several clients, with 400 days of daily uptime and an SLO report that shows the error budget used.
 - **[Incident Kit](https://github.com/nuttakulsv/incident-kit)** — Incident management, on-call rotation, alerts and status pages using GitHub Actions. [Demo](https://nuttakulsv.github.io/incident-kit/).
 - **[Thai PII Scan](https://github.com/nuttakulsv/thai-pii-scan)** — Personal data detection in source code, fixtures, logs and commits.
 - **[No Prod Data](https://github.com/nuttakulsv/no-prod-data)** · **[Leaky Bundle](https://github.com/nuttakulsv/leaky-bundle)** — Production data access controls for coding agents and client-side secret detection.
@@ -43,7 +55,6 @@ My open-source work focuses on engineering tools, public APIs, application secur
 ### Thai developer tools & open data
 
 - **[Thai Address API](https://github.com/nuttakulsv/thai-address-api)** — Address parsing, autocomplete, postcode lookup and reverse geocoding. [Demo](https://nuttakulsv.github.io/thai-address-api/).
-- **[PromptPay Slip Parser](https://github.com/nuttakulsv/promptpay-slip-parser)** — Transfer-slip QR decoding, CRC checks, bank identification and duplicate reference detection. [Demo](https://nuttakulsv.github.io/promptpay-slip-parser/).
 - **[Thai e-GP](https://github.com/nuttakulsv/thai-egp)** · **[Thai Local Spend](https://github.com/nuttakulsv/thai-local-spend)** — Public procurement data processing and expenditure visualization. [Demo](https://nuttakulsv.github.io/thai-local-spend/).
 - **[Thai Speakable](https://github.com/nuttakulsv/thai-speakable)** · **[Thai Search Kit](https://github.com/nuttakulsv/thai-search-kit)** · **[Thai PDF Kit](https://github.com/nuttakulsv/thai-pdf-kit)** — Thai language support for speech, search and document rendering.
 - **[ThaiProof](https://github.com/nuttakulsv/thaiproof)** — Thai language proofreading and text-quality checks for web applications, CLI workflows and CI. [Demo](https://nuttakulsv.github.io/thaiproof/).
