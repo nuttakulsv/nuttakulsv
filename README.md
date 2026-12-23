@@ -2,23 +2,37 @@
 
 **Full Stack Engineer | Backend Architecture, System Design & Application Security**
 
-9+ years of experience developing web applications, backend APIs and production systems. I work primarily with TypeScript, Next.js and NestJS, covering system design, development, deployment and maintenance.
+I build backend systems and find out how they fail before customers do. 9+ years with web applications, APIs and production systems, mostly TypeScript, NestJS and Next.js.
 
-My open-source work focuses on engineering tools, public APIs, application security, AI integration and software for Thai developers.
+Lately I work on one question: **what happens to people's money when software gets no answer?**
 
 [Work GitHub account](https://github.com/nuttakulBeanX)
 
-## Featured projects
+## Selected work
+
+### [lost-answer](https://github.com/nuttakulsv/lost-answer)
+
+A proxy that lets the payment provider take the money and then loses its answer, and tells you whether your app charged twice or never found out. I measured common HTTP clients with it. axios-retry, PHP curl, Guzzle and Java's `HttpURLConnection` can each turn one charge into two and report success. [The survey](https://github.com/nuttakulsv/lost-answer/blob/main/survey/README.md)
+
+### [Tradeoff Lab](https://github.com/nuttakulsv/tradeoff-lab)
+
+One order system built three ways, load-tested and broken on purpose, so that monolith or microservices can be argued with numbers. Lost payment answers left up to 336 customers charged without an order. A table and 75 lines brought that to zero, without a broker. [Design decisions](https://github.com/nuttakulsv/tradeoff-lab/tree/main/docs/decisions)
 
 ### [PromptPay Slip Parser](https://github.com/nuttakulsv/promptpay-slip-parser)
 
 [![A slip image goes in, one status comes out](https://raw.githubusercontent.com/nuttakulsv/promptpay-slip-parser/main/docs/hero-en.svg)](https://github.com/nuttakulsv/promptpay-slip-parser)
 
-A customer sends a picture of a Thai transfer slip. Did they really pay? One call reads the QR, blocks reused slips and confirms the money with a slip checking service. Library, command line and HTTP service. [Try it in the browser](https://nuttakulsv.github.io/promptpay-slip-parser/).
+A customer sends a picture of a Thai transfer slip. Did they really pay? One call reads the QR, blocks reused slips and confirms the money with a slip checking service. [Try it in the browser](https://nuttakulsv.github.io/promptpay-slip-parser/)
 
-### [Tradeoff Lab](https://github.com/nuttakulsv/tradeoff-lab)
+### [live-services](https://github.com/nuttakulsv/live-services)
 
-One order system built three ways, load-tested and broken on purpose, so the monolith or microservices question can be argued with numbers. When payment answers were lost for 10 seconds, the plain monolith charged up to 336 customers who got no order. A table and 75 lines brought that to zero, without a broker. [The write-up](https://github.com/nuttakulsv/tradeoff-lab/blob/main/docs/articles/no-answer-is-not-no-charge.th.md) (Thai) · [Design decisions](https://github.com/nuttakulsv/tradeoff-lab/tree/main/docs/decisions)
+Service levels, error budgets and incident records for the six public services I run. Checked on a schedule, with the raw data in the open. [Current numbers](https://github.com/nuttakulsv/live-services/tree/data)
+
+### Writing (Thai)
+
+- [One charge became two, and nobody asked for a retry](https://github.com/nuttakulsv/lost-answer/blob/main/docs/articles/curl-charged-twice.th.md)
+- [No answer does not mean no charge](https://github.com/nuttakulsv/tradeoff-lab/blob/main/docs/articles/no-answer-is-not-no-charge.th.md)
+- [One millisecond took nine tenths of the throughput](https://github.com/nuttakulsv/tradeoff-lab/blob/main/docs/articles/one-millisecond.th.md)
 
 ### Live applications
 
@@ -28,7 +42,8 @@ One order system built three ways, load-tested and broken on purpose, so the mon
 | Astronomy API with over 218,000 catalog entries, 3D exploration, NASA surface maps and MCP support. Listed in [Public APIs](https://github.com/public-apis/public-apis#science--math). | System architecture simulator for capacity planning, tail latency, resource bottlenecks, scaling and failure scenarios. |
 | [API documentation](https://cosmodex.nuttakul-sv.workers.dev/) · [3D explorer](https://cosmodex.nuttakul-sv.workers.dev/explore/) | [Live demo](https://infra-toybox.nuttakul-sv.workers.dev/) |
 
-## Selected repositories
+<details>
+<summary><b>More projects</b>: backend, security, AI tooling, Thai developer tools</summary>
 
 ### Backend & architecture
 
@@ -59,8 +74,7 @@ One order system built three ways, load-tested and broken on purpose, so the mon
 - **[Thai Speakable](https://github.com/nuttakulsv/thai-speakable)** · **[Thai Search Kit](https://github.com/nuttakulsv/thai-search-kit)** · **[Thai PDF Kit](https://github.com/nuttakulsv/thai-pdf-kit)** — Thai language support for speech, search and document rendering.
 - **[ThaiProof](https://github.com/nuttakulsv/thaiproof)** — Thai language proofreading and text-quality checks for web applications, CLI workflows and CI. [Demo](https://nuttakulsv.github.io/thaiproof/).
 
-<details>
-<summary>Additional projects</summary>
+### Additional projects
 
 - **Engineering leadership** — [Engineering Ladder TH](https://github.com/nuttakulsv/engineering-ladder-th), a Thai engineering career framework with a [self-assessment tool](https://nuttakulsv.github.io/engineering-ladder-th/)
 - **AI development tooling** — [Honest Tests](https://github.com/nuttakulsv/honest-tests), [Safe Migrations](https://github.com/nuttakulsv/safe-migrations), [Stay in Lane](https://github.com/nuttakulsv/stay-in-lane), [Was It Me](https://github.com/nuttakulsv/was-it-me), [Receipts](https://github.com/nuttakulsv/receipts), [Think Like](https://github.com/nuttakulsv/think-like)
