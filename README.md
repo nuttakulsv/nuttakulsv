@@ -12,7 +12,7 @@ Lately I work on one question: **what happens to people's money when software ge
 
 ### [Ticket Rush](https://github.com/nuttakulsv/ticket-rush)
 
-A million simulated people want 50,000 tickets at once. Two small Node processes and one PostgreSQL sell every ticket exactly once, while a server is killed and the database crashes. Moving one lock took selling from 162 to 62,753 tickets a second. [What runs out first, and what happens then](https://github.com/nuttakulsv/ticket-rush/blob/main/docs/limits.md)
+A million simulated people want 50,000 tickets at once. Two small Node processes and one PostgreSQL sell every ticket exactly once, while a server is killed and the database crashes. Moving one lock took selling from 142 to 60,999 tickets a second. [What runs out first, and what happens then](https://github.com/nuttakulsv/ticket-rush/blob/main/docs/limits.md)
 
 ### [lost-answer](https://github.com/nuttakulsv/lost-answer)
 
