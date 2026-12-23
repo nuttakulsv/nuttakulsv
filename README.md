@@ -10,6 +10,10 @@ Lately I work on one question: **what happens to people's money when software ge
 
 ## Selected work
 
+### [Ticket Rush](https://github.com/nuttakulsv/ticket-rush)
+
+A million simulated people want 50,000 tickets at once. Two small Node processes and one PostgreSQL sell every ticket exactly once, while a server is killed and the database crashes. Moving one lock took selling from 162 to 62,753 tickets a second. [What runs out first, and what happens then](https://github.com/nuttakulsv/ticket-rush/blob/main/docs/limits.md)
+
 ### [lost-answer](https://github.com/nuttakulsv/lost-answer)
 
 A proxy that lets the payment provider take the money and then loses its answer, and tells you whether your app charged twice or never found out. I measured common HTTP clients with it. axios-retry, PHP curl, Guzzle and Java's `HttpURLConnection` can each turn one charge into two and report success. [The survey](https://github.com/nuttakulsv/lost-answer/blob/main/survey/README.md)
@@ -28,11 +32,11 @@ A customer sends a picture of a Thai transfer slip. Did they really pay? One cal
 
 Service levels, error budgets and incident records for the six public services I run. Checked on a schedule, with the raw data in the open. [Current numbers](https://github.com/nuttakulsv/live-services/tree/data)
 
-### Writing (Thai)
+### Writing
 
-- [One charge became two, and nobody asked for a retry](https://github.com/nuttakulsv/lost-answer/blob/main/docs/articles/curl-charged-twice.th.md)
-- [No answer does not mean no charge](https://github.com/nuttakulsv/tradeoff-lab/blob/main/docs/articles/no-answer-is-not-no-charge.th.md)
-- [One millisecond took nine tenths of the throughput](https://github.com/nuttakulsv/tradeoff-lab/blob/main/docs/articles/one-millisecond.th.md)
+- [One charge became two, and nobody asked for a retry](https://github.com/nuttakulsv/lost-answer/blob/main/docs/articles/curl-charged-twice.md) ([Thai](https://github.com/nuttakulsv/lost-answer/blob/main/docs/articles/curl-charged-twice.th.md))
+- In Thai: [No answer does not mean no charge](https://github.com/nuttakulsv/tradeoff-lab/blob/main/docs/articles/no-answer-is-not-no-charge.th.md)
+- In Thai: [One millisecond took nine tenths of the throughput](https://github.com/nuttakulsv/tradeoff-lab/blob/main/docs/articles/one-millisecond.th.md)
 
 ### Live applications
 
